@@ -3,3 +3,9 @@ contact_links:
   - name: Security Vulnerability Reporting
     url: https://github.com/axiskuhlii/axis_kuhlii_documentation/blob/master/SECURITY.md
     about: Please review SECURITY.md before reporting security-sensitive issues.
+  - name: GitHub Discussions
+    url: https://github.com/orgs/axiskuhlii/discussions
+    about: Ask questions, propose ideas, and discuss Axis Kuhlii development.
+  - name: Telegram Community
+    url: https://t.me/axiskuhliiofficial
+    about: Official Axis Kuhlii Telegram community channel.

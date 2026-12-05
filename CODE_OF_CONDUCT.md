@@ -20,4 +20,4 @@ Contributors and maintainers of **Axis Kuhlii** (`axiskuhlii`) pledge to make pa
 
 Project maintainers may edit, close, or reject contributions and revoke community access when this Code of Conduct is violated.
 
-- **Reporting Contact:** `[TBD — Official moderation contact to be published once public community channels open]`
+- **Reporting Contact:** Report violations directly to organization maintainers via GitHub Discussions (https://github.com/orgs/axiskuhlii/discussions) or Telegram (https://t.me/axiskuhliiofficial).
