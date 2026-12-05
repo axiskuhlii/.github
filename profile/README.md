@@ -77,7 +77,7 @@ Organization-owned repositories follow lowercase `snake_case` naming with the `a
 | [`device_xiaomi_ginkgo`](https://github.com/axiskuhlii/device_xiaomi_ginkgo) | Xiaomi Redmi Note 8 (ginkgo) device tree | Active (`master` / `ak-17.0`) |
 | [`axis_kuhlii_settings`](https://github.com/axiskuhlii/axis_kuhlii_settings) | Custom **Kuhlii Settings** (`dev.axiskuhlii.settings`) | Active (`master` / `ak-17.0`) |
 | [`axis_kuhlii_updater`](https://github.com/axiskuhlii/axis_kuhlii_updater) | Custom **Kuhlii Updater** OTA client (`dev.axiskuhlii.updater`) | Active (`master` / `ak-17.0`) |
-| `axis_kuhlii_website` | Official project website and OTA metadata portal | Active / Pending Publish (`master`) |
+| [`axis_kuhlii_website`](https://github.com/axiskuhlii/axis_kuhlii_website) | Official project website and OTA metadata portal | Active (`master`) |
 
 *Note: Upstream Android components (such as `packages/apps/Settings` or device/kernel repositories) retain standard Android naming conventions inside the source tree and manifest path mappings.*
 
@@ -103,10 +103,10 @@ Axis Kuhlii welcomes contributors across documentation, design, AOSP engineering
 
 ## 9. Community Information
 
-Official communication channels have not yet been launched:
+Project web, source, and community channels:
 
 - **GitHub Organization:** https://github.com/axiskuhlii
-- **Website:** `[TBD]`
+- **Website:** https://axiskuhlii.github.io/axis_kuhlii_website/
 - **Issue Tracker:** GitHub Issues on public repositories under https://github.com/axiskuhlii
 - **Chat / Community Forum:** `[TBD]`
 - **Social Media:** `[TBD]`
