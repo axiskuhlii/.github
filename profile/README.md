@@ -106,7 +106,7 @@ Official communication channels have not yet been launched:
 
 - **GitHub Organization:** https://github.com/axiskuhlii
 - **Website:** `[TBD]`
-- **Issue Tracker / Discussions:** `[TBD — Enable on public repositories as created]`
+- **Issue Tracker:** GitHub Issues on public repositories under https://github.com/axiskuhlii
 - **Chat / Community Forum:** `[TBD]`
 - **Social Media:** `[TBD]`
 
