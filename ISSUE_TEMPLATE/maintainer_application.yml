@@ -1,0 +1,41 @@
+name: Official Device Maintainer Application
+description: Apply to maintain an officially supported Axis Kuhlii OS device target
+title: "[Maintainer] <OEM> <Device Model> (<codename>)"
+labels: ["maintainer-application", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for applying to maintain a device for **Axis Kuhlii OS**. Review `DEVICE_SUPPORT.md` and `SECURITY.md` in `axis_kuhlii_documentation` before submitting.
+  - type: input
+    id: codename
+    attributes:
+      label: Device Codename & Model
+      placeholder: "e.g., ginkgo — Xiaomi Redmi Note 8"
+    validations:
+      required: true
+  - type: input
+    id: kernel_source
+    attributes:
+      label: Open-Source GPL-2.0 Kernel Repository URL
+      placeholder: "https://github.com/..."
+    validations:
+      required: true
+  - type: input
+    id: device_tree
+    attributes:
+      label: Device & Common Tree Repository URL(s)
+      placeholder: "https://github.com/..."
+    validations:
+      required: true
+  - type: checkboxes
+    id: readiness_checks
+    attributes:
+      label: Mandatory Technical Requirements
+      options:
+        - label: Builds boot cleanly with SELinux strictly set to enforcing
+          required: true
+        - label: RIL, Wi-Fi, Bluetooth, audio, camera, sensors, and charging work reliably
+          required: true
+        - label: No test-keys in public builds and full SPDX/LICENSE attribution preserved
+          required: true
