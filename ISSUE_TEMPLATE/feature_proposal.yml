@@ -1,0 +1,30 @@
+name: Feature Proposal
+description: Propose a purposeful addition aligned with Axis Kuhlii philosophy.
+title: "[Proposal]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every feature proposal is evaluated against four criteria: Purpose, Maintenance Cost, Safety (SELinux/compatibility), and UI Cohesion.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What real usability, privacy, or reliability problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Design
+      description: Describe the minimal, maintainable implementation path.
+    validations:
+      required: true
+  - type: textarea
+    id: maintenance
+    attributes:
+      label: Maintenance & AOSP Rebase Impact
+      description: Which upstream AOSP packages/frameworks are touched, and how will it survive monthly ASB / yearly Android rebases?
+    validations:
+      required: true

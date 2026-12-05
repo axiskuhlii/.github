@@ -1,0 +1,39 @@
+name: Bug Report
+description: Report a reproducible bug in Axis Kuhlii documentation, tooling, or builds.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue. Please provide verifiable details only. Do not report security vulnerabilities publicly; see `SECURITY.md`.
+  - type: input
+    id: component
+    attributes:
+      label: Affected Repository / Component
+      placeholder: e.g., axis_kuhlii_documentation, KuhliiSettings
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Clear summary of what happened versus expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment / Logs
+      description: Relevant OS/build info, device codename (if applicable), or logcat/dmesg output.
+    validations:
+      required: false
