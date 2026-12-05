@@ -58,8 +58,8 @@ Axis Kuhlii takes a disciplined middle path:
 |---|---|---|
 | Brand Identity & Visual System | **Published** | Logos, color system, `Josefin Sans` typography, and guidelines defined |
 | Governance & Compliance Policies | **Published** | Contributing, multi-license compliance, build/device/signing guides, and security policies published |
-| AOSP Source Manifest & Base | **Active (`ak-17.0`)** | Android 17 (`lineage-24.0` / `android-17.0.0_r1` / `cp2a`) manifest, vendor media/RRO/sepolicy, and companion apps |
-| Reference Device Bring-Up | **Active (`ak-17.0`)** | Xiaomi Redmi Note 8 (`ginkgo`) device tree published; remote compilation pending |
+| AOSP Source Manifest & Base | **Active** | Android 17 (`lineage-24.0` / `android-17.0.0_r1` / `cp2a`) manifest, vendor media/RRO/sepolicy, and companion apps |
+| Reference Device Bring-Up | **Active** | Xiaomi Redmi Note 8 (`ginkgo`) device tree published; remote compilation pending |
 | Public ROM Builds / OTA | **Not Available** | No binary releases or download links exist at this stage |
 
 ---
@@ -70,14 +70,15 @@ Organization-owned repositories follow lowercase `snake_case` naming with the `a
 
 | Repository | Purpose | Status |
 |---|---|---|
-| [`.github`](https://github.com/axiskuhlii/.github) | GitHub organization profile, brand assets, and community templates | Active (`master`) |
-| [`axis_kuhlii_documentation`](https://github.com/axiskuhlii/axis_kuhlii_documentation) | Brand identity, design guidelines, and public documentation | Active (`master`) |
-| [`axis_kuhlii_manifest`](https://github.com/axiskuhlii/axis_kuhlii_manifest) | Android source manifest and repository sync configuration | Active (`master` / `ak-17.0`) |
-| [`axis_kuhlii_vendor`](https://github.com/axiskuhlii/axis_kuhlii_vendor) | Core vendor configuration, versioning, media, RRO, and build rules | Active (`master` / `ak-17.0`) |
-| [`device_xiaomi_ginkgo`](https://github.com/axiskuhlii/device_xiaomi_ginkgo) | Xiaomi Redmi Note 8 (ginkgo) device tree | Active (`master` / `ak-17.0`) |
-| [`axis_kuhlii_settings`](https://github.com/axiskuhlii/axis_kuhlii_settings) | Custom **Kuhlii Settings** (`dev.axiskuhlii.settings`) | Active (`master` / `ak-17.0`) |
-| [`axis_kuhlii_updater`](https://github.com/axiskuhlii/axis_kuhlii_updater) | Custom **Kuhlii Updater** OTA client (`dev.axiskuhlii.updater`) | Active (`master` / `ak-17.0`) |
-| [`axis_kuhlii_website`](https://github.com/axiskuhlii/axis_kuhlii_website) | Official project website and OTA metadata portal | Active (`master`) |
+| [`.github`](https://github.com/axiskuhlii/.github) | GitHub organization profile, brand assets, and community templates | Active |
+| [`axis_kuhlii_documentation`](https://github.com/axiskuhlii/axis_kuhlii_documentation) | Brand identity, design guidelines, and public documentation | Active |
+| [`axis_kuhlii_manifest`](https://github.com/axiskuhlii/axis_kuhlii_manifest) | Android source manifest and repository sync configuration | Active |
+| [`axis_kuhlii_vendor`](https://github.com/axiskuhlii/axis_kuhlii_vendor) | Core vendor configuration, versioning, media, RRO, and build rules | Active |
+| [`device_xiaomi_ginkgo`](https://github.com/axiskuhlii/device_xiaomi_ginkgo) | Xiaomi Redmi Note 8 (ginkgo) device tree | Active |
+| [`axis_kuhlii_settings`](https://github.com/axiskuhlii/axis_kuhlii_settings) | Custom **Kuhlii Settings** (`dev.axiskuhlii.settings`) | Active |
+| [`axis_kuhlii_updater`](https://github.com/axiskuhlii/axis_kuhlii_updater) | Custom **Kuhlii Updater** OTA client (`dev.axiskuhlii.updater`) | Active |
+| [`axis_kuhlii_website`](https://github.com/axiskuhlii/axis_kuhlii_website) | Official project website and OTA metadata portal | Active |
+| [`discussions`](https://github.com/axiskuhlii/discussions) | Community discussions, announcements, and project proposals | Active |
 
 *Note: Upstream Android components (such as `packages/apps/Settings` or device/kernel repositories) retain standard Android naming conventions inside the source tree and manifest path mappings.*
 
@@ -85,8 +86,8 @@ Organization-owned repositories follow lowercase `snake_case` naming with the `a
 
 ## 7. Device Support Information
 
-- **Supported Devices:** None officially released yet (`[TBD]` — initial bring-up target: `ginkgo`).
-- **Maintainer Roster:** `[TBD — Applications open upon first signed device bring-up]`.
+- **Supported Devices:** None officially released yet (initial bring-up target: Xiaomi Redmi Note 8 `ginkgo`).
+- **Maintainer Roster:** `ginkgo` — `@rasvanjaya21` (Bring-Up); open applications via [maintainer application form](https://github.com/axiskuhlii/.github/blob/master/ISSUE_TEMPLATE/maintainer_application.yml).
 - **Bring-Up Policy:** Device trees, common trees, vendor blobs, and kernel sources are accepted only after clean bring-up, SELinux `enforcing`, and hardware verification per `DEVICE_SUPPORT.md`.
 
 ---
@@ -97,7 +98,7 @@ Axis Kuhlii welcomes contributors across documentation, design, AOSP engineering
 
 - Review `CONTRIBUTING.md`, `BRAND_GUIDELINES.md`, and `LICENSE_POLICY.md` in `axis_kuhlii_documentation` before submitting pull requests.
 - Keep commits atomic, properly attributed, and free of unverified third-party binaries or unlicensed cherry-picks.
-- **Maintainer Contact:** `[TBD]`
+- **Maintainer Contact:** https://github.com/orgs/axiskuhlii/discussions
 
 ---
 
@@ -108,8 +109,8 @@ Project web, source, and community channels:
 - **GitHub Organization:** https://github.com/axiskuhlii
 - **Website:** https://axiskuhlii.github.io/axis_kuhlii_website/
 - **Issue Tracker:** GitHub Issues on public repositories under https://github.com/axiskuhlii
-- **Chat / Community Forum:** `[TBD]`
-- **Social Media:** `[TBD]`
+- **Chat / Community Forum:** https://github.com/orgs/axiskuhlii/discussions
+- **Telegram:** https://t.me/axiskuhliiofficial
 
 ---
 
