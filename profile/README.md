@@ -56,10 +56,10 @@ Axis Kuhlii takes a disciplined middle path:
 
 | Area | Status | Notes |
 |---|---|---|
-| Brand Identity & Visual System | **Established (Phase 1)** | Logos, color system, typography, and guidelines defined |
-| Governance & Compliance Policies | **Established (Phase 1)** | Contributing, multi-license compliance, and security policies published |
-| AOSP Source Manifest & Base | **Active (Phase 2)** | Android 17 (`ak-17.0`, LineageOS `lineage-24.0` / `android-17.0.0_r1` / `cp2a`) manifest & core vendor published; remote baseline compile pending |
-| Reference Device Bring-Up | **Active (Phase 3)** | Xiaomi Redmi Note 8 (`ginkgo`) device tree published; remote product validation & Phase 4 build pending |
+| Brand Identity & Visual System | **Established (Phase 1)** | Logos, color system, `Josefin Sans` typography, and guidelines defined |
+| Governance & Compliance Policies | **Established (Phase 1)** | Contributing, multi-license compliance, build/device guides, and security policies published |
+| AOSP Source Manifest & Base | **Active (`ak-17.0`)** | Android 17 (`lineage-24.0` / `android-17.0.0_r1` / `cp2a`) manifest, vendor media/RRO/sepolicy, and companion apps |
+| Reference Device Bring-Up | **Active (`ak-17.0`)** | Xiaomi Redmi Note 8 (`ginkgo`) device tree published; remote product compilation deferred |
 | Public ROM Builds / OTA | **Not Available** | No binary releases or download links exist at this stage |
 
 ---
@@ -75,8 +75,8 @@ As Axis Kuhlii progresses from Phase 1 (Foundation) into source bring-up, organi
 | [`axis_kuhlii_manifest`](https://github.com/axiskuhlii/axis_kuhlii_manifest) | Android source manifest and repository sync configuration | Active (Phase 2 — `master` / `ak-17.0`) |
 | [`axis_kuhlii_vendor`](https://github.com/axiskuhlii/axis_kuhlii_vendor) | Core vendor configuration, versioning, and build rules | Active (Phase 2 — `master` / `ak-17.0`) |
 | [`device_xiaomi_ginkgo`](https://github.com/axiskuhlii/device_xiaomi_ginkgo) | Xiaomi Redmi Note 8 (ginkgo) device tree | Active (Phase 3 — `master` / `ak-17.0`) |
-| `axis_kuhlii_packages_apps_kuhlii_settings` | Custom **Kuhlii Settings** (`dev.axiskuhlii.settings`) | Planned (Phase 5) |
-| `axis_kuhlii_packages_apps_kuhlii_updater` | Custom **Kuhlii Updater** OTA client (`dev.axiskuhlii.updater`) | Planned (Phase 5–6) |
+| `axis_kuhlii_settings` | Custom **Kuhlii Settings** (`dev.axiskuhlii.settings`) | Active (Phase 5 — `master` / `ak-17.0`) |
+| `axis_kuhlii_updater` | Custom **Kuhlii Updater** OTA client (`dev.axiskuhlii.updater`) | Active (Phase 5–6 — `master` / `ak-17.0`) |
 | `axis_kuhlii_website` | Official project website and device portal | Planned (Phase 6) |
 
 *Note: Upstream Android components (such as `packages/apps/Settings` or device/kernel repositories) retain standard Android naming conventions inside the source tree and manifest path mappings.*
