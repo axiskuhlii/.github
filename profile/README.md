@@ -1,0 +1,123 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/axiskuhlii/.github/master/assets/axis_kuhlii_logo_light.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/axiskuhlii/.github/master/assets/axis_kuhlii_logo_primary.svg" />
+    <img src="https://raw.githubusercontent.com/axiskuhlii/.github/master/assets/axis_kuhlii_logo_primary.svg" alt="Axis Kuhlii" width="460" />
+  </picture>
+</p>
+
+<h3 align="center">Rare by Nature. Open by Design.</h3>
+
+<p align="center">
+  An independent Android Custom ROM project built on the Android Open Source Project (AOSP),<br/>
+  inspired by the Bawean Deer (<em>Axis kuhlii</em>) of Bawean Island, Indonesia.
+</p>
+
+---
+
+## 1. Project Introduction
+
+**Axis Kuhlii** (`axis_kuhlii`) is an open-source Android operating system initiative focused on delivering **Axis Kuhlii OS** — a clean, predictable, and well-engineered mobile experience.
+
+Named after the critically endangered Bawean Deer (*Axis kuhlii*), endemic to Bawean Island in Gresik, East Java, Indonesia, the project draws inspiration from the species' agility, quiet resilience, and distinct Indonesian origin.
+
+> **Disclaimer:** Axis Kuhlii is an independent software and Android engineering project. It is **not** a wildlife conservation organization and holds no official affiliation with wildlife authorities or conservation agencies.
+
+---
+
+## 2. Official Tagline
+
+**Rare by Nature. Open by Design.**
+
+---
+
+## 3. Project Philosophy
+
+Modern Android distributions often swing between two extremes: sterile stock builds lacking everyday ergonomics, or bloated forks packed with redundant toggles and unmaintainable patches.
+
+Axis Kuhlii takes a disciplined middle path:
+- **Purposeful engineering over feature count**: Every system modification must justify its maintenance cost across future AOSP rebases.
+- **Clarity in architecture**: Upstream Android conventions stay intact where the build system expects them; custom components are isolated cleanly.
+- **Transparency in status**: Planned work is never presented as shipped software.
+
+---
+
+## 4. Key Principles
+
+- **Stability First** — Clean upstream tracking, predictable SELinux enforcement, and verifiable builds.
+- **Minimalism** — Restraint in UI, settings hierarchy, and background services.
+- **Performance & Efficiency** — Respect battery, memory, and scheduler behavior without placebo tweaks.
+- **Privacy by Default** — Zero telemetry, transparent permission surfaces, and prompt security patch integration.
+- **Open Collaboration** — Reproducible documentation, clear licensing compliance, and respectful attribution.
+
+---
+
+## 5. Project Status
+
+| Area | Status | Notes |
+|---|---|---|
+| Brand Identity & Visual System | **Established (Phase 1)** | Logos, color system, typography, and guidelines defined |
+| Governance & Compliance Policies | **Established (Phase 1)** | Contributing, multi-license compliance, and security policies published |
+| AOSP Source Manifest & Base | **Planned (Phase 2)** | Target Android version under evaluation |
+| Reference Device Bring-Up | **Planned (Phase 3)** | No supported devices announced yet |
+| Public ROM Builds / OTA | **Not Available** | No binary releases or download links exist at this stage |
+
+---
+
+## 6. Repository Directory
+
+As Axis Kuhlii progresses from Phase 1 (Foundation) into source bring-up, organization-owned repositories follow lowercase `snake_case` naming with the `axis_kuhlii_` prefix:
+
+| Repository | Purpose | Status |
+|---|---|---|
+| `.github` | Organization profile, templates, and community health files | Active (Phase 1) |
+| `axis_kuhlii_manifest` | AOSP & ROM source synchronization manifest | Planned (Phase 2) |
+| `axis_kuhlii_vendor` | Core OS build configuration, overlays, and branding | Planned (Phase 2) |
+| `axis_kuhlii_packages_apps_kuhlii_settings` | Custom **Kuhlii Settings** (`dev.axiskuhlii.settings`) | Planned (Phase 5) |
+| `axis_kuhlii_packages_apps_kuhlii_updater` | Custom **Kuhlii Updater** OTA client (`dev.axiskuhlii.updater`) | Planned (Phase 5–6) |
+| `axis_kuhlii_documentation` | Public brand guidelines, vector assets, governance, and compliance policies | Active (Phase 1) |
+| `axis_kuhlii_website` | Official project website and device portal | Planned (Phase 6) |
+
+*Note: Upstream Android components (such as `packages/apps/Settings` or device/kernel repositories) retain standard Android naming conventions inside the source tree and manifest path mappings.*
+
+---
+
+## 7. Device Support Information
+
+- **Supported Devices:** None officially supported yet (`[TBD]` in Phase 3–4).
+- **Maintainer Roster:** `[TBD — Applications not yet open]`.
+- **Bring-Up Policy:** Device trees, common trees, vendor blobs, and kernel sources will be accepted only after the core Phase 2–4 reference bring-up is verified and documented.
+
+---
+
+## 8. Contribution Guidelines
+
+Axis Kuhlii welcomes contributors across documentation, design, AOSP engineering, and future device maintenance.
+
+- Review `CONTRIBUTING.md`, `BRAND_GUIDELINES.md`, and `LICENSE_POLICY.md` in `axis_kuhlii_documentation` before submitting pull requests.
+- Keep commits atomic, properly attributed, and free of unverified third-party binaries or unlicensed cherry-picks.
+- **Maintainer Contact:** `[TBD]`
+
+---
+
+## 9. Community Information
+
+Official communication channels have not yet been launched:
+
+- **GitHub Organization:** https://github.com/axiskuhlii
+- **Website:** `[TBD]`
+- **Issue Tracker / Discussions:** `[TBD — Enable on public repositories as created]`
+- **Chat / Community Forum:** `[TBD]`
+- **Social Media:** `[TBD]`
+
+---
+
+## 10. License and Attribution Policy
+
+Axis Kuhlii respects all upstream open-source licenses:
+
+- **Project-original documentation, tooling, and custom Android Java/Kotlin components:** Apache License 2.0 (unless noted otherwise in the specific component).
+- **Linux kernel and GPL-covered components:** GNU General Public License v2.0 (GPL-2.0) or the component's respective upstream license.
+- **Third-party & upstream AOSP / ROM references:** Original copyright notices, `NOTICE` files, and license headers are strictly preserved. No third-party artwork, proprietary blobs, or documentation may be copied without explicit permission or license compatibility.
+
+See [LICENSE_POLICY.md](https://github.com/axiskuhlii/axis_kuhlii_documentation/blob/master/LICENSE_POLICY.md) in `axis_kuhlii_documentation` for full compliance rules.
