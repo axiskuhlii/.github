@@ -58,8 +58,8 @@ Axis Kuhlii takes a disciplined middle path:
 |---|---|---|
 | Brand Identity & Visual System | **Established (Phase 1)** | Logos, color system, typography, and guidelines defined |
 | Governance & Compliance Policies | **Established (Phase 1)** | Contributing, multi-license compliance, and security policies published |
-| AOSP Source Manifest & Base | **Planned (Phase 2)** | Target Android version under evaluation |
-| Reference Device Bring-Up | **Planned (Phase 3)** | No supported devices announced yet |
+| AOSP Source Manifest & Base | **Active (Phase 2)** | Android 17 (`ak-17.0`, LineageOS `lineage-24.0` / `android-17.0.0_r1` / `cp2a`) manifest & core vendor published; remote baseline compile pending |
+| Reference Device Bring-Up | **In Preparation (Phase 3)** | Initial reference device bring-up under preparation; no official releases yet |
 | Public ROM Builds / OTA | **Not Available** | No binary releases or download links exist at this stage |
 
 ---
@@ -70,12 +70,12 @@ As Axis Kuhlii progresses from Phase 1 (Foundation) into source bring-up, organi
 
 | Repository | Purpose | Status |
 |---|---|---|
-| `.github` | Organization profile, templates, and community health files | Active (Phase 1) |
-| `axis_kuhlii_manifest` | AOSP & ROM source synchronization manifest | Planned (Phase 2) |
-| `axis_kuhlii_vendor` | Core OS build configuration, overlays, and branding | Planned (Phase 2) |
+| [`.github`](https://github.com/axiskuhlii/.github) | GitHub organization profile, brand assets, and community templates | Active (Phase 1 — `master`) |
+| [`axis_kuhlii_documentation`](https://github.com/axiskuhlii/axis_kuhlii_documentation) | Brand identity, design guidelines, and public documentation | Active (Phase 1 — `master`) |
+| [`axis_kuhlii_manifest`](https://github.com/axiskuhlii/axis_kuhlii_manifest) | Android source manifest and repository sync configuration | Active (Phase 2 — `master` / `ak-17.0`) |
+| [`axis_kuhlii_vendor`](https://github.com/axiskuhlii/axis_kuhlii_vendor) | Core vendor configuration, versioning, and build rules | Active (Phase 2 — `master` / `ak-17.0`) |
 | `axis_kuhlii_packages_apps_kuhlii_settings` | Custom **Kuhlii Settings** (`dev.axiskuhlii.settings`) | Planned (Phase 5) |
 | `axis_kuhlii_packages_apps_kuhlii_updater` | Custom **Kuhlii Updater** OTA client (`dev.axiskuhlii.updater`) | Planned (Phase 5–6) |
-| `axis_kuhlii_documentation` | Public brand guidelines, vector assets, governance, and compliance policies | Active (Phase 1) |
 | `axis_kuhlii_website` | Official project website and device portal | Planned (Phase 6) |
 
 *Note: Upstream Android components (such as `packages/apps/Settings` or device/kernel repositories) retain standard Android naming conventions inside the source tree and manifest path mappings.*
