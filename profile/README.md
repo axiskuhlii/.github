@@ -56,28 +56,28 @@ Axis Kuhlii takes a disciplined middle path:
 
 | Area | Status | Notes |
 |---|---|---|
-| Brand Identity & Visual System | **Established (Phase 1)** | Logos, color system, `Josefin Sans` typography, and guidelines defined |
-| Governance & Compliance Policies | **Established (Phase 1)** | Contributing, multi-license compliance, build/device guides, and security policies published |
+| Brand Identity & Visual System | **Published** | Logos, color system, `Josefin Sans` typography, and guidelines defined |
+| Governance & Compliance Policies | **Published** | Contributing, multi-license compliance, build/device/signing guides, and security policies published |
 | AOSP Source Manifest & Base | **Active (`ak-17.0`)** | Android 17 (`lineage-24.0` / `android-17.0.0_r1` / `cp2a`) manifest, vendor media/RRO/sepolicy, and companion apps |
-| Reference Device Bring-Up | **Active (`ak-17.0`)** | Xiaomi Redmi Note 8 (`ginkgo`) device tree published; remote product compilation deferred |
+| Reference Device Bring-Up | **Active (`ak-17.0`)** | Xiaomi Redmi Note 8 (`ginkgo`) device tree published; remote compilation pending |
 | Public ROM Builds / OTA | **Not Available** | No binary releases or download links exist at this stage |
 
 ---
 
 ## 6. Repository Directory
 
-As Axis Kuhlii progresses from Phase 1 (Foundation) into source bring-up, organization-owned repositories follow lowercase `snake_case` naming with the `axis_kuhlii_` prefix:
+Organization-owned repositories follow lowercase `snake_case` naming with the `axis_kuhlii_` prefix:
 
 | Repository | Purpose | Status |
 |---|---|---|
-| [`.github`](https://github.com/axiskuhlii/.github) | GitHub organization profile, brand assets, and community templates | Active (Phase 1 — `master`) |
-| [`axis_kuhlii_documentation`](https://github.com/axiskuhlii/axis_kuhlii_documentation) | Brand identity, design guidelines, and public documentation | Active (Phase 1 — `master`) |
-| [`axis_kuhlii_manifest`](https://github.com/axiskuhlii/axis_kuhlii_manifest) | Android source manifest and repository sync configuration | Active (Phase 2 — `master` / `ak-17.0`) |
-| [`axis_kuhlii_vendor`](https://github.com/axiskuhlii/axis_kuhlii_vendor) | Core vendor configuration, versioning, and build rules | Active (Phase 2 — `master` / `ak-17.0`) |
-| [`device_xiaomi_ginkgo`](https://github.com/axiskuhlii/device_xiaomi_ginkgo) | Xiaomi Redmi Note 8 (ginkgo) device tree | Active (Phase 3 — `master` / `ak-17.0`) |
-| `axis_kuhlii_settings` | Custom **Kuhlii Settings** (`dev.axiskuhlii.settings`) | Active (Phase 5 — `master` / `ak-17.0`) |
-| `axis_kuhlii_updater` | Custom **Kuhlii Updater** OTA client (`dev.axiskuhlii.updater`) | Active (Phase 5–6 — `master` / `ak-17.0`) |
-| `axis_kuhlii_website` | Official project website and device portal | Planned (Phase 6) |
+| [`.github`](https://github.com/axiskuhlii/.github) | GitHub organization profile, brand assets, and community templates | Active (`master`) |
+| [`axis_kuhlii_documentation`](https://github.com/axiskuhlii/axis_kuhlii_documentation) | Brand identity, design guidelines, and public documentation | Active (`master`) |
+| [`axis_kuhlii_manifest`](https://github.com/axiskuhlii/axis_kuhlii_manifest) | Android source manifest and repository sync configuration | Active (`master` / `ak-17.0`) |
+| [`axis_kuhlii_vendor`](https://github.com/axiskuhlii/axis_kuhlii_vendor) | Core vendor configuration, versioning, media, RRO, and build rules | Active (`master` / `ak-17.0`) |
+| [`device_xiaomi_ginkgo`](https://github.com/axiskuhlii/device_xiaomi_ginkgo) | Xiaomi Redmi Note 8 (ginkgo) device tree | Active (`master` / `ak-17.0`) |
+| [`axis_kuhlii_settings`](https://github.com/axiskuhlii/axis_kuhlii_settings) | Custom **Kuhlii Settings** (`dev.axiskuhlii.settings`) | Active (`master` / `ak-17.0`) |
+| [`axis_kuhlii_updater`](https://github.com/axiskuhlii/axis_kuhlii_updater) | Custom **Kuhlii Updater** OTA client (`dev.axiskuhlii.updater`) | Active (`master` / `ak-17.0`) |
+| `axis_kuhlii_website` | Official project website and OTA metadata portal | Active / Pending Publish (`master`) |
 
 *Note: Upstream Android components (such as `packages/apps/Settings` or device/kernel repositories) retain standard Android naming conventions inside the source tree and manifest path mappings.*
 
@@ -85,9 +85,9 @@ As Axis Kuhlii progresses from Phase 1 (Foundation) into source bring-up, organi
 
 ## 7. Device Support Information
 
-- **Supported Devices:** None officially supported yet (`[TBD]` in Phase 3–4).
-- **Maintainer Roster:** `[TBD — Applications not yet open]`.
-- **Bring-Up Policy:** Device trees, common trees, vendor blobs, and kernel sources will be accepted only after the core Phase 2–4 reference bring-up is verified and documented.
+- **Supported Devices:** None officially released yet (`[TBD]` — initial bring-up target: `ginkgo`).
+- **Maintainer Roster:** `[TBD — Applications open upon first signed device bring-up]`.
+- **Bring-Up Policy:** Device trees, common trees, vendor blobs, and kernel sources are accepted only after clean bring-up, SELinux `enforcing`, and hardware verification per `DEVICE_SUPPORT.md`.
 
 ---
 
