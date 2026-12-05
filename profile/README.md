@@ -118,6 +118,7 @@ Official communication channels have not yet been launched:
 Axis Kuhlii respects all upstream open-source licenses:
 
 - **Project-original documentation, tooling, and custom Android Java/Kotlin components:** Apache License 2.0 (unless noted otherwise in the specific component).
+- **Public documentation & wallpapers (`axis_kuhlii_documentation` `*.md`, `guidelines/`, `wallpapers/`):** Creative Commons Attribution-ShareAlike 4.0 (`CC BY-SA 4.0`); official brand marks (`logos/`, `icons/`, `social/`, `bootanimation/`) are licensed under `CC BY-ND 4.0` subject to `BRAND_GUIDELINES.md`.
 - **Linux kernel and GPL-covered components:** GNU General Public License v2.0 (GPL-2.0) or the component's respective upstream license.
 - **Third-party & upstream AOSP / ROM references:** Original copyright notices, `NOTICE` files, and license headers are strictly preserved. No third-party artwork, proprietary blobs, or documentation may be copied without explicit permission or license compatibility.
 
